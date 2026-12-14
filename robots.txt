@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wellcomservices.github.io/siteweb/sitemap.xml
+Sitemap: https://studio.wellcomservices.fr/sitemap.xml

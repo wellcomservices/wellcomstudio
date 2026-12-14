@@ -8,6 +8,6 @@
 
 ## Pages
 
-- [Accueil et demande de maquette](https://wellcomservices.github.io/siteweb/) : présentation de l'offre, réalisation (site d'Arkéo BTP), formulaire de demande
-- [Mentions légales](https://wellcomservices.github.io/siteweb/mentions-legales.html)
-- [Politique de confidentialité](https://wellcomservices.github.io/siteweb/confidentialite.html)
+- [Accueil et demande de maquette](https://studio.wellcomservices.fr/) : présentation de l'offre, réalisation (site d'Arkéo BTP), formulaire de demande
+- [Mentions légales](https://studio.wellcomservices.fr/mentions-legales.html)
+- [Politique de confidentialité](https://studio.wellcomservices.fr/confidentialite.html)
