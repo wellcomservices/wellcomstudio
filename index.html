@@ -288,11 +288,13 @@ footer b{font-family:Comfortaa,sans-serif;color:var(--ink)}footer b span{color:v
 {
 const ENVOI_VERS='contact@wellcomservices.fr';
 const $=id=>document.getElementById(id);
-const SITES={arkeo:{nom:'Arkéo BTP',dom:'arkeobtp.fr'}};
+const SITES={arkeo:{nom:'Arkéo BTP',dom:['arkeobtp.fr'],img:'arkeo.jpg',mob:'arkeo-mobile.jpg',pos:'left top'},emyson:{nom:'Emy Son',dom:['emyson.fr','wellcomservices.github.io/emyson'],img:'emyson.jpg',mob:'emyson-mobile.jpg',pos:'center top'}};
 const p=new URLSearchParams(location.search),h=location.hash.slice(1),ref=document.referrer;
 let from=p.get('site')||(SITES[h]?h:'');
-if(!from)for(const k in SITES)if(ref.includes(SITES[k].dom))from=k;
+if(!from)for(const k in SITES)if(SITES[k].dom.some(d=>ref.includes(d)))from=k;
 if(SITES[from]){const s=SITES[from];
+ const st=document.querySelector('.stage'),li=document.querySelector('.screen img'),pi=document.querySelector('.phone img');
+ if(st&&li&&pi&&from!=='arkeo'){li.src=s.img;li.alt=`Page d'accueil du site d'${s.nom} sur ordinateur`;li.style.objectPosition=s.pos;pi.src=s.mob;pi.alt=`Page d'accueil du site d'${s.nom} sur téléphone`;st.setAttribute('aria-label',`Le site d'${s.nom}, créé par Wellcom, sur ordinateur et sur téléphone`)}
  $('from-txt').textContent=`Vous venez du site ${s.nom} ? C'est nous qui l'avons créé.`;
  $('titre').innerHTML='Et si le prochain, <em>c\'était le vôtre ?</em>';
  $('lead').textContent='On crée des sites pour les entreprises et associations qui se lancent, et on vous montre le résultat avant même que vous vous engagiez.'}
